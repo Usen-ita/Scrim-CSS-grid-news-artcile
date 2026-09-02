@@ -5,6 +5,10 @@ This was a project intended to practice on creating a responsive layout using CS
 ## Screenshot
 ![](./Screenshot.png)
 
+## Links
+
+- live site URL: (https://css-grid-news-article-usen.netlify.app/)
+
 ## My process
 
 - Drafted the html 
