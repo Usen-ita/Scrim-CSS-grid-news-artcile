@@ -15,11 +15,11 @@
     --font-family: 'Open Sans', sans-serif;
 
     /*typography*/
-    --a-h1: calc((28/16) * 1rem); /* 28px */
-    --a-h2: calc(var(--a-h1, 28px) - 4); /*24px*/
-    --a-h3: calc(var(--a-h1, 28px) - 12); /*16px*/
-    --a-p: calc(var(--a-h1, 28px) - 14); /*14px*/
-    --a-p-small: calc(var(--a-h1, 28px) - 16); /*12px*/
+    --a-h1: calc((30/16) * 1rem); /* 30px */
+    --a-h2: calc(var(--a-h1, 30px) - 4); /*26px*/
+    --a-h3: calc(var(--a-h1, 30px) - 12); /*18px*/
+    --a-p: calc(var(--a-h1, 30px) - 14); /*16px*/
+    --a-p-small: calc(var(--a-h1, 30px) - 16); /*14px*/
 
     --fw-bold: 700;
     --fw-semibold: calc(var(--fw-bold, 700) - 100); /*600*/
@@ -50,7 +50,7 @@ h1{
 
 h2 {
     font-size: var(--a-h2, 24px);
-    line-height: 32px;
+    line-height: 150%;
     font-weight: var(--fw-semibold, 600);
     margin-top: 0;
     margin-bottom: 0.5em;
