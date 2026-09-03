@@ -32,7 +32,6 @@ This was a project intended to practice on creating a responsive layout using CS
 ## Author
 
 - Website - [Usen-ita Asanga](https://www.linkedin.com/in/usen-ita-u-asanga|)
-- Frontend Mentor - [@Usen-ita](https://www.frontendmentor.io/profile/Usen-ita)
 - Twitter - [@usen_web](https://x.com/usen_web)
 
 
