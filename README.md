@@ -3,7 +3,7 @@
 This was a project intended to practice on creating a responsive layout using CSS grid. 
 
 ## Screenshot
-![](./Screenshot.png)
+![](./code-translation-2.png)
 
 ## Links
 
