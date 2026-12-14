@@ -43,7 +43,7 @@ h1, h2, h3, li {
 
 h1{
     font-size: var(--a-h1, 28px);
-    line-height: 32px;
+    line-height: calc(32/16 * 1em); /* 32px */
     margin-top: 0;
     margin-bottom: 0.5em;
 }
@@ -65,7 +65,7 @@ h3 {
 
 p {
     font-size: var(--a-p, 14px);
-    line-height: 18px;
+    line-height: calc(18/16 * 1em); /* 18px */
     font-weight: var(--fw-regular, 400);
     margin-top: 0;
     color: var(--text-color, #5a5a5a);
