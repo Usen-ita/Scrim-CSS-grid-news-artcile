@@ -11,7 +11,7 @@ This was a project intended to practice on creating a responsive layout using CS
 
 ## My process
 
-- Drafted the html 
+- Drafted the html.
 - created css variables for the colours and typography to make it easier to edit repetitive styles.
 - Used CSS grid to create the responsive layout.
 - linked the css file to the index.html.
